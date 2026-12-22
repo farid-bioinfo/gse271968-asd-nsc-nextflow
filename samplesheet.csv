@@ -1,0 +1,7 @@
+sample_id,condition,h5_file,line,sex
+Ctrl_290,control,GSE271968_D8_Ctrl_290_filtered_feature_bc_matrix.h5,#290,male
+Ctrl_311,control,GSE271968_D8_Ctrl_311_filtered_feature_bc_matrix.h5,#311,female
+Ctrl_317,control,GSE271968_D8_Ctrl_317_filtered_feature_bc_matrix.h5,#317,female
+ASD_375,ASD,GSE271968_D8_ASD_375_filtered_feature_bc_matrix.h5,#375,male
+ASD_384,ASD,GSE271968_D8_ASD_384_filtered_feature_bc_matrix.h5,#384,male
+ASD_434,ASD,GSE271968_D8_ASD_434_filtered_feature_bc_matrix.h5,#434,male
