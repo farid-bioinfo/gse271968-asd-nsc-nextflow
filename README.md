@@ -55,8 +55,8 @@ Do ASD-derived neural stem cells show differences in cellular quality/complexity
 
 | File | Description |
 |---|---|
-| results/qc/<sample>_qc_summary.csv | Per-sample QC metrics |
-| results/qc/<sample>_filtered.h5ad | Filtered AnnData object |
+| results/qc/SAMPLE_qc_summary.csv | Per-sample QC metrics |
+| results/qc/SAMPLE_filtered.h5ad | Filtered AnnData object |
 | results/qc/all_samples_qc_summary.csv | Combined QC table (6 samples) |
 | docs/qc_summary.csv | Small copy of the combined table (version-controlled) |
 
